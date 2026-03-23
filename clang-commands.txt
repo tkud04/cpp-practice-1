@@ -1,0 +1,5 @@
+Compile
+clang++ [filename]
+
+Compile (disable compiler extensions), use c++ 17
+clang++ -pedantic-errors -std=c++17 [filename]

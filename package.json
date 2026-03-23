@@ -1,0 +1,7 @@
+{
+  "name": "stdcheck",
+  "packageManager": "yarn@4.5.0",
+  "scripts":{
+    "build": "clang++ -pedantic-errors -std=c++17 ./src/main.cpp"
+  }
+}
